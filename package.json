@@ -1,0 +1,31 @@
+{
+  "name": "gmaps-category-scraper",
+  "version": "3.0.0",
+  "description": "Bulletproof Puppeteer-based Google Maps category scraper with network interception",
+  "main": "puppeteer-scraper.js",
+  "scripts": {
+    "start": "node puppeteer-scraper.js",
+    "dev": "nodemon puppeteer-scraper.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.7.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "google-maps",
+    "scraper",
+    "puppeteer",
+    "web-scraping",
+    "category-extraction"
+  ],
+  "author": "",
+  "license": "MIT"
+}

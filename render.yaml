@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: gmaps-scraper
+    env: node
+    buildCommand: npm install
+    startCommand: node puppeteer-scraper.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUPPETEER_SKIP_CHROMIUM_DOWNLOAD
+        value: false
